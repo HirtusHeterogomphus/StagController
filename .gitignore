@@ -1,0 +1,25 @@
+# KiCad local state and backups
+*.kicad_prl
+**/.history/
+*-backups/
+fp-info-cache
+_autosave-*
+*.lck
+
+# Generated fabrication outputs
+gerber/
+gerbers/
+fabrication/
+fab/
+plots/
+*.gbr
+*.gbrjob
+*.drl
+*.pos
+*.rpt
+*.net
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
